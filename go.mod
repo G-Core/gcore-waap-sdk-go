@@ -1,6 +1,6 @@
 module github.com/G-Core/gcore-waap-sdk-go
 
-go 1.25
+go 1.27.4
 
 require (
 	github.com/getkin/kin-openapi v0.149.0
